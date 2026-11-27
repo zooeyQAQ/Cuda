@@ -55,4 +55,8 @@
 | Down，M=1024（TFLOP/s） | 149.57 / 194.81 | 189.97 / 193.84 | 150.34 / 194.58 |
 | 显存内 D2D Copy（GB/s，读写合计） | 1047.43 / 1105.13 | 1105.11 / 1106.28 | 1051.97 / 1105.24 |
 
-锁频阶段持续方阵的功耗中位数仍约 350 W，实际 SM 频率中位数分别为 1867、1897 MHz，SW Power Capping 计数持续增长。三种 GEMM 在各机各阶段捕获的 CUDA kernel 名称一致。A/B/A 支持将微测差异归因于与自动时钟／功耗管理相关的行为。固件内部的触发条件、6000D 的 BF16 算力和该因素对 4B 整机 QPS 的贡献仍需独立测量。 [BF16 算力与采样汇总](bf16-and-clocks.csv) · [NVIDIA 时钟和降频计数器](https://docs.nvidia.com/deploy/nvidia-smi/)
+锁频阶段持续方阵的功耗中位数仍约 350 W，实际 SM 频率中位数分别为 1867、1897 MHz，SW Power Capping 计数持续增长。三种 GEMM 在各机各阶段捕获的 CUDA kernel 名称一致。A/B/A 支持将微测差异归因于与自动时钟／功耗管理相关的行为。固件内部的触发条件和 6000D 的 BF16 算力仍需独立测量。 [BF16 算力与采样汇总](bf16-and-clocks.csv) · [NVIDIA 时钟和降频计数器](https://docs.nvidia.com/deploy/nvidia-smi/)
+
+## Qwen3-4B GPU 时钟与硬件计数器
+
+60/C8 的 GPU1 复测中，两台 P5K 的 QPS 差距从 22.8% 缩至 2.1%，恢复自动后回到 21.8%。1024/C32 在两台均触发 350 W 功耗限制时，QPS 和每秒 warp 指令量随时钟策略的变化均很小。[端到端 A/B/A 与 10 kHz 硬件采样](./qwen3-4b-clocks/README.md)
