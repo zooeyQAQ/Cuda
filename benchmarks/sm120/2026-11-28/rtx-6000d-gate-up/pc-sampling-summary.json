@@ -1,0 +1,149 @@
+{
+  "kernel": "_ZN7cutlass7Kernel2I67cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x256_32x4_tn_align8EEvNT_6ParamsE",
+  "grid": [
+    16,
+    38,
+    1
+  ],
+  "block": [
+    128,
+    1,
+    1
+  ],
+  "cubin_crc": "00000000470270e6",
+  "cubin_sha256": "5ecaec2f7a0c934d5cf0316da6f8e3def48bdf2a071556c783f54c5b361695e2",
+  "target_text_bytes": 68736,
+  "target_text_sha256": "c97cc352a70dcc99bd53a955f4bc39d9169f02b9b259943e8aca190100fea7c7",
+  "graph_kernel_us": [
+    190.079,
+    190.207,
+    190.559,
+    190.688
+  ],
+  "eager_kernel_us": [
+    191.903,
+    189.472,
+    189.791,
+    189.823
+  ],
+  "pc_samples_by_run": {
+    "0": 14832,
+    "1": 14819,
+    "2": 14857,
+    "3": 14803,
+    "4": 14957,
+    "5": 14831,
+    "6": 14835,
+    "7": 14788
+  },
+  "reason_samples_by_mode": {
+    "graph": {
+      "wait": 40796,
+      "selected": 9582,
+      "lg_throttle": 210,
+      "dispatch_stall": 378,
+      "short_scoreboard": 942,
+      "math_pipe_throttle": 70,
+      "long_scoreboard": 5780,
+      "branch_resolving": 144,
+      "mio_throttle": 168,
+      "barrier": 1184,
+      "no_instructions": 31,
+      "drain": 25,
+      "misc": 1
+    },
+    "eager": {
+      "lg_throttle": 304,
+      "wait": 41105,
+      "selected": 9309,
+      "long_scoreboard": 5780,
+      "dispatch_stall": 397,
+      "math_pipe_throttle": 45,
+      "branch_resolving": 172,
+      "short_scoreboard": 929,
+      "mio_throttle": 154,
+      "barrier": 1158,
+      "no_instructions": 26,
+      "drain": 31,
+      "misc": 1
+    }
+  },
+  "top_pc_reason_pairs": [
+    {
+      "pc_offset": "0x2200",
+      "reason": "long_scoreboard",
+      "samples": 8541,
+      "opcode": "BAR.SYNC.DEFER_BLOCKING"
+    },
+    {
+      "pc_offset": "0x2780",
+      "reason": "barrier",
+      "samples": 1537,
+      "opcode": "LDSM.16.M88.4"
+    },
+    {
+      "pc_offset": "0x2280",
+      "reason": "wait",
+      "samples": 1034,
+      "opcode": "UIADD3"
+    },
+    {
+      "pc_offset": "0x2680",
+      "reason": "wait",
+      "samples": 1010,
+      "opcode": "UIADD3"
+    },
+    {
+      "pc_offset": "0x25a0",
+      "reason": "wait",
+      "samples": 991,
+      "opcode": "UIADD3"
+    },
+    {
+      "pc_offset": "0x2460",
+      "reason": "wait",
+      "samples": 987,
+      "opcode": "UIADD3"
+    },
+    {
+      "pc_offset": "0x28d0",
+      "reason": "wait",
+      "samples": 985,
+      "opcode": "UIADD3"
+    },
+    {
+      "pc_offset": "0x2500",
+      "reason": "wait",
+      "samples": 983,
+      "opcode": "UIADD3"
+    },
+    {
+      "pc_offset": "0x2890",
+      "reason": "wait",
+      "samples": 982,
+      "opcode": "UIADD3"
+    },
+    {
+      "pc_offset": "0x25c0",
+      "reason": "wait",
+      "samples": 981,
+      "opcode": "UIADD3"
+    },
+    {
+      "pc_offset": "0x2400",
+      "reason": "wait",
+      "samples": 980,
+      "opcode": "UIADD3"
+    },
+    {
+      "pc_offset": "0x2700",
+      "reason": "wait",
+      "samples": 979,
+      "opcode": "UIADD3"
+    }
+  ],
+  "architecture": "sm_120",
+  "torch_version": "2.13.0+cu130",
+  "cupti_version": "13.3",
+  "collection_mode": "continuous; one graph or eager launch per measured range"
+}

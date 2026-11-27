@@ -7,3 +7,5 @@
 - [60 token 短请求 C16 分析](./short-requests.md)　两次回放中，6000D-A 约 212 QPS，P5K-B 约 274 QPS。固定每批 7 条、总 476 个新 token 时，两卡 Prefill GPU 时长相差 8.17 ms，其中 7.90 ms 来自 BF16 矩阵乘。相同形状的真实 Chat trace 复现了差距。
 
 仓库保存测试口径、逐形状或逐轮数据、功耗与频率分桶，以及可以直接阅读的图表。
+
+后续在两张 6000D 上复现了 Gate/Up 的 CTA 拖尾，并验证了实载 SASS 与 PC 的对齐。 [CTA 与 PC 采样](../../2026-11-28/rtx-6000d-gate-up/README.md)

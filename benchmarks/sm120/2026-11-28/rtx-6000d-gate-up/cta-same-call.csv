@@ -1,0 +1,8 @@
+batch,regime,layer,duration_us,launch_reported_after_175us,last_completion_bin_start_us
+1,natural,11,1158.719,0,952.819
+1,natural,12,561.95,0,413.127
+1,natural,20,644.03,0,391.613
+1,natural,21,1283.902,0,774.134
+1,natural,22,779.773,0,641.38
+1,natural,30,505.886,0,249.851
+1,natural,32,1036.414,0,736.378
