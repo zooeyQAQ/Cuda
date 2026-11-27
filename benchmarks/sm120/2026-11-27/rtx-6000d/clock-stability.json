@@ -1,0 +1,78 @@
+[
+  {
+    "case": "steady16384",
+    "elapsed_s": 44.209007263183594,
+    "hardware_samples": 44209,
+    "sm_mhz_p10_p50_p90": [
+      2370.0,
+      2422.0,
+      2422.0
+    ],
+    "gpc_mhz_p10_p50_p90": [
+      2405.63632,
+      2428.9761,
+      2429.7523584
+    ],
+    "sm_at_least_2400_pct": 88.8055704338511,
+    "sm_last_10s_median_mhz": 2422.0,
+    "gpc_last_10s_median_mhz": 2429.1337,
+    "tflops_p10_p50_p90": [
+      143.15763983731406,
+      143.31993264211215,
+      143.39797615497588
+    ],
+    "tflops_first_last_5_median": [
+      142.71372149159325,
+      143.33253866504273
+    ],
+    "power_median_w": 421.65,
+    "power_max_w": 449.4,
+    "sw_power_cap_us_delta": 0,
+    "hw_thermal_us_delta": 0,
+    "temperature_min_max_c": [
+      39.0,
+      56.0
+    ],
+    "sm_issue_pct_mean": 7.876088579248569,
+    "tensor_active_pct_mean": 91.2161098418874,
+    "dram_read_pct_mean": 14.663801488384719
+  },
+  {
+    "case": "steady8192",
+    "elapsed_s": 21.795215129852295,
+    "hardware_samples": 21795,
+    "sm_mhz_p10_p50_p90": [
+      2422.0,
+      2422.0,
+      2422.0
+    ],
+    "gpc_mhz_p10_p50_p90": [
+      2419.25256,
+      2428.877476,
+      2429.838878
+    ],
+    "sm_at_least_2400_pct": 100.0,
+    "sm_last_10s_median_mhz": 2422.0,
+    "gpc_last_10s_median_mhz": 2428.87185,
+    "tflops_p10_p50_p90": [
+      141.9929849128507,
+      142.0607153753241,
+      142.12856211492092
+    ],
+    "tflops_first_last_5_median": [
+      142.11224039568899,
+      142.06896871939048
+    ],
+    "power_median_w": 418.01,
+    "power_max_w": 434.35,
+    "sw_power_cap_us_delta": 0,
+    "hw_thermal_us_delta": 0,
+    "temperature_min_max_c": [
+      55.0,
+      59.0
+    ],
+    "sm_issue_pct_mean": 7.898967653131452,
+    "tensor_active_pct_mean": 81.056159669649,
+    "dram_read_pct_mean": 11.437623308098187
+  }
+]
