@@ -1,0 +1,10 @@
+{
+  "version": "0.5.21",
+  "mamba_ssm_dtype": "bfloat16",
+  "linear_attn_decode_backend": "flashinfer",
+  "linear_attn_prefill_backend": "triton",
+  "attention_backend": "flashinfer",
+  "max_total_num_tokens": 933748,
+  "effective_max_running_requests": 57,
+  "mamba_slots": 289
+}

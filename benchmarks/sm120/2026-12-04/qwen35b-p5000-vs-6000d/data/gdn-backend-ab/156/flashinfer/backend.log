@@ -1,0 +1,2 @@
+[2026-12-04 11:54:51] Linear attention kernel backend: decode=flashinfer, prefill=triton, verify=triton
+[2026-12-04 11:54:51] GDN kernel dispatcher: decode=FlashInferGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=False

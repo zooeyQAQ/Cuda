@@ -1,0 +1,7 @@
+{
+  "version": "0.5.21",
+  "limit": 57,
+  "mamba_slots": 289,
+  "kv_capacity": 488308,
+  "mixed_chunk": false
+}

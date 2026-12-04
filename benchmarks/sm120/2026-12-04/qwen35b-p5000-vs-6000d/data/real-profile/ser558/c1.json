@@ -1,0 +1,46 @@
+{
+  "completed": 3,
+  "input": {
+    "n": 3,
+    "mean": 1589.6666666666667,
+    "min": 1583,
+    "max": 1600,
+    "p50": 1586,
+    "p75": 1600,
+    "p95": 1600,
+    "p99": 1600,
+    "p99.9": 1600,
+    "p99.99": 1600
+  },
+  "output": {
+    "n": 3,
+    "mean": 103,
+    "min": 103,
+    "max": 103,
+    "p50": 103,
+    "p75": 103,
+    "p95": 103,
+    "p99": 103,
+    "p99.9": 103,
+    "p99.99": 103
+  },
+  "seq": [
+    4,
+    5,
+    6
+  ],
+  "before": {
+    "prompt_tokens_total": 6367.0,
+    "generation_tokens_total": 412.0,
+    "cached_tokens_total": 2944.0,
+    "num_running_reqs": 1.0,
+    "num_queue_reqs": 0.0
+  },
+  "after": {
+    "prompt_tokens_total": 11136.0,
+    "generation_tokens_total": 721.0,
+    "cached_tokens_total": 7360.0,
+    "num_running_reqs": 0.0,
+    "num_queue_reqs": 0.0
+  }
+}

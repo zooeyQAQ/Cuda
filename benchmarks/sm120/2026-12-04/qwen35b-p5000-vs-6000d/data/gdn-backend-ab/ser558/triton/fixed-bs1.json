@@ -1,0 +1,53 @@
+{
+  "samples": [
+    {
+      "wall_s": 0.5638749989448115,
+      "cached_tokens": 0,
+      "requests": 1,
+      "output": 103
+    },
+    {
+      "wall_s": 0.5380908120423555,
+      "cached_tokens": 1472,
+      "requests": 1,
+      "output": 103
+    },
+    {
+      "wall_s": 0.5335843600332737,
+      "cached_tokens": 1472,
+      "requests": 1,
+      "output": 103
+    },
+    {
+      "wall_s": 0.5341488689882681,
+      "cached_tokens": 1472,
+      "requests": 1,
+      "output": 103
+    },
+    {
+      "wall_s": 0.5341345389606431,
+      "cached_tokens": 1472,
+      "requests": 1,
+      "output": 103
+    },
+    {
+      "wall_s": 0.5337329970207065,
+      "cached_tokens": 1472,
+      "requests": 1,
+      "output": 103
+    },
+    {
+      "wall_s": 0.5340420509455726,
+      "cached_tokens": 1472,
+      "requests": 1,
+      "output": 103
+    },
+    {
+      "wall_s": 0.5337473669787869,
+      "cached_tokens": 1472,
+      "requests": 1,
+      "output": 103
+    }
+  ],
+  "median_ms": 534.0882949531078
+}

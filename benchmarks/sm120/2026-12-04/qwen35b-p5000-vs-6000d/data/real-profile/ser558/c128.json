@@ -1,0 +1,42 @@
+{
+  "completed": 355,
+  "input": {
+    "n": 355,
+    "mean": 1587.7521126760564,
+    "min": 1529,
+    "max": 1687,
+    "p50": 1595,
+    "p75": 1608,
+    "p95": 1626,
+    "p99": 1646,
+    "p99.9": 1687,
+    "p99.99": 1687
+  },
+  "output": {
+    "n": 355,
+    "mean": 101.4281690140845,
+    "min": 84,
+    "max": 103,
+    "p50": 103,
+    "p75": 103,
+    "p95": 103,
+    "p99": 103,
+    "p99.9": 103,
+    "p99.99": 103
+  },
+  "before": {
+    "prompt_tokens_total": 281295.0,
+    "generation_tokens_total": 17961.0,
+    "cached_tokens_total": 234432.0,
+    "num_running_reqs": 57.0,
+    "num_queue_reqs": 71.0
+  },
+  "after": {
+    "prompt_tokens_total": 371765.0,
+    "generation_tokens_total": 23748.0,
+    "cached_tokens_total": 318336.0,
+    "num_running_reqs": 34.0,
+    "num_queue_reqs": 68.0
+  },
+  "first_case": 8192
+}

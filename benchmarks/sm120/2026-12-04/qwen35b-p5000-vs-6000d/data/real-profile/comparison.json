@@ -1,0 +1,560 @@
+{
+  "c1_extend": {
+    "156": {
+      "n": 3,
+      "span_median_ms": 33.7591474609375,
+      "span_mean_ms": 33.443349934895835,
+      "kv_min_mean_max": [
+        1583,
+        1589.6666666666667,
+        1600
+      ],
+      "kernel_groups": {
+        "gdn_prefill": {
+          "mean_ms": 0.8156173333333334,
+          "median_ms": 0.8110379999999999,
+          "calls_per_step": {
+            "90": 3
+          }
+        },
+        "gdn_conv": {
+          "mean_ms": 0.13461166666666669,
+          "median_ms": 0.135549,
+          "calls_per_step": {
+            "30": 3
+          }
+        },
+        "full_attention": {
+          "mean_ms": 0.2262503333333333,
+          "median_ms": 0.21990600000000002,
+          "calls_per_step": {
+            "10": 3
+          }
+        },
+        "moe_experts": {
+          "mean_ms": 14.781092000000003,
+          "median_ms": 14.539620000000003,
+          "calls_per_step": {
+            "80": 3
+          }
+        },
+        "moe_route_reduce": {
+          "mean_ms": 0.3152653333333334,
+          "median_ms": 0.321602,
+          "calls_per_step": {
+            "120": 3
+          }
+        },
+        "cutlass_gemm_universal": {
+          "mean_ms": 2.0561946666666673,
+          "median_ms": 2.0358110000000007,
+          "calls_per_step": {
+            "160": 3
+          }
+        },
+        "activation": {
+          "mean_ms": 0.9641523333333333,
+          "median_ms": 0.965318,
+          "calls_per_step": {
+            "80": 3
+          }
+        }
+      }
+    },
+    "ser558": {
+      "n": 3,
+      "span_median_ms": 26.08457421875,
+      "span_mean_ms": 26.302985026041668,
+      "kv_min_mean_max": [
+        1583,
+        1589.6666666666667,
+        1600
+      ],
+      "kernel_groups": {
+        "gdn_prefill": {
+          "mean_ms": 0.817518,
+          "median_ms": 0.814501,
+          "calls_per_step": {
+            "90": 3
+          }
+        },
+        "gdn_conv": {
+          "mean_ms": 0.14441533333333334,
+          "median_ms": 0.144257,
+          "calls_per_step": {
+            "30": 3
+          }
+        },
+        "full_attention": {
+          "mean_ms": 0.20910966666666667,
+          "median_ms": 0.208768,
+          "calls_per_step": {
+            "10": 3
+          }
+        },
+        "moe_experts": {
+          "mean_ms": 14.644833666666667,
+          "median_ms": 14.479521,
+          "calls_per_step": {
+            "80": 3
+          }
+        },
+        "moe_route_reduce": {
+          "mean_ms": 0.33470000000000005,
+          "median_ms": 0.336803,
+          "calls_per_step": {
+            "120": 3
+          }
+        },
+        "cutlass_gemm_universal": {
+          "mean_ms": 2.2365166666666663,
+          "median_ms": 2.1873039999999992,
+          "calls_per_step": {
+            "160": 3
+          }
+        },
+        "activation": {
+          "mean_ms": 1.2923946666666666,
+          "median_ms": 1.293153,
+          "calls_per_step": {
+            "80": 3
+          }
+        }
+      }
+    }
+  },
+  "c1_decode": {
+    "156": {
+      "n": 300,
+      "span_median_ms": 5.02669140625,
+      "span_mean_ms": 5.043451718749999,
+      "kv_min_mean_max": [
+        1584.0,
+        1640.3666666666666,
+        1703.0
+      ],
+      "kernel_groups": {
+        "gdn_recurrent": {
+          "mean_ms": 0.1717301933333333,
+          "median_ms": 0.1717585,
+          "calls_per_step": {
+            "30": 300
+          }
+        },
+        "gdn_conv": {
+          "mean_ms": 0.05370634666666667,
+          "median_ms": 0.0536975,
+          "calls_per_step": {
+            "30": 300
+          }
+        },
+        "full_attention": {
+          "mean_ms": 0.09753828666666667,
+          "median_ms": 0.09726349999999999,
+          "calls_per_step": {
+            "10": 300
+          }
+        },
+        "moe_experts": {
+          "mean_ms": 1.23323251,
+          "median_ms": 1.233259,
+          "calls_per_step": {
+            "80": 300
+          }
+        },
+        "moe_route_reduce": {
+          "mean_ms": 0.6300017866666667,
+          "median_ms": 0.6298710000000001,
+          "calls_per_step": {
+            "120": 300
+          }
+        },
+        "cutlass_gemm_universal": {
+          "mean_ms": 1.8220676466666665,
+          "median_ms": 1.8218915000000004,
+          "calls_per_step": {
+            "160": 300
+          }
+        },
+        "activation": {
+          "mean_ms": 0.8795454966666666,
+          "median_ms": 0.8789904999999999,
+          "calls_per_step": {
+            "80": 300
+          }
+        }
+      }
+    },
+    "ser558": {
+      "n": 300,
+      "span_median_ms": 5.19842919921875,
+      "span_mean_ms": 5.197546145833333,
+      "kv_min_mean_max": [
+        1584.0,
+        1640.3666666666666,
+        1703.0
+      ],
+      "kernel_groups": {
+        "gdn_recurrent": {
+          "mean_ms": 0.17428906333333333,
+          "median_ms": 0.1742885,
+          "calls_per_step": {
+            "30": 300
+          }
+        },
+        "gdn_conv": {
+          "mean_ms": 0.06063214,
+          "median_ms": 0.06064,
+          "calls_per_step": {
+            "30": 300
+          }
+        },
+        "full_attention": {
+          "mean_ms": 0.10761136666666667,
+          "median_ms": 0.1075845,
+          "calls_per_step": {
+            "10": 300
+          }
+        },
+        "moe_experts": {
+          "mean_ms": 1.2187138333333334,
+          "median_ms": 1.2189005,
+          "calls_per_step": {
+            "80": 300
+          }
+        },
+        "moe_route_reduce": {
+          "mean_ms": 0.6164725533333334,
+          "median_ms": 0.6163400000000001,
+          "calls_per_step": {
+            "120": 300
+          }
+        },
+        "cutlass_gemm_universal": {
+          "mean_ms": 1.9041968200000006,
+          "median_ms": 1.9042925000000013,
+          "calls_per_step": {
+            "160": 300
+          }
+        },
+        "activation": {
+          "mean_ms": 0.9198772500000001,
+          "median_ms": 0.919701,
+          "calls_per_step": {
+            "80": 300
+          }
+        }
+      }
+    }
+  },
+  "c128_bs57_all": {
+    "156": {
+      "n": 52,
+      "span_median_ms": 21.322908203125,
+      "span_mean_ms": 21.571349252554086,
+      "kv_min_mean_max": [
+        1628.1052631578948,
+        1650.8313090418353,
+        1671.421052631579
+      ],
+      "kernel_groups": {
+        "gdn_recurrent": {
+          "mean_ms": 5.132710923076923,
+          "median_ms": 5.1337165,
+          "calls_per_step": {
+            "30": 52
+          }
+        },
+        "gdn_conv": {
+          "mean_ms": 0.21802975,
+          "median_ms": 0.21820850000000006,
+          "calls_per_step": {
+            "30": 52
+          }
+        },
+        "full_attention": {
+          "mean_ms": 0.7790425576923077,
+          "median_ms": 0.785265,
+          "calls_per_step": {
+            "10": 52
+          }
+        },
+        "moe_experts": {
+          "mean_ms": 10.99655898076923,
+          "median_ms": 10.853907500000004,
+          "calls_per_step": {
+            "80": 52
+          }
+        },
+        "moe_route_reduce": {
+          "mean_ms": 0.26300524999999997,
+          "median_ms": 0.26264000000000004,
+          "calls_per_step": {
+            "120": 52
+          }
+        },
+        "cutlass_gemm_universal": {
+          "mean_ms": 2.1791896153846158,
+          "median_ms": 2.1764849999999996,
+          "calls_per_step": {
+            "160": 52
+          }
+        },
+        "activation": {
+          "mean_ms": 0.9203307692307694,
+          "median_ms": 0.9182740000000003,
+          "calls_per_step": {
+            "80": 52
+          }
+        }
+      }
+    },
+    "ser558": {
+      "n": 50,
+      "span_median_ms": 20.6673056640625,
+      "span_mean_ms": 20.41594611328125,
+      "kv_min_mean_max": [
+        1589.9122807017543,
+        1631.9105263157894,
+        1671.9122807017543
+      ],
+      "kernel_groups": {
+        "gdn_recurrent": {
+          "mean_ms": 4.2268507600000005,
+          "median_ms": 4.2391675,
+          "calls_per_step": {
+            "30": 50
+          }
+        },
+        "gdn_conv": {
+          "mean_ms": 0.17555764,
+          "median_ms": 0.1759045,
+          "calls_per_step": {
+            "30": 50
+          }
+        },
+        "full_attention": {
+          "mean_ms": 0.6106634400000001,
+          "median_ms": 0.6126739999999999,
+          "calls_per_step": {
+            "10": 50
+          }
+        },
+        "moe_experts": {
+          "mean_ms": 10.75112682,
+          "median_ms": 11.020662500000002,
+          "calls_per_step": {
+            "80": 50
+          }
+        },
+        "moe_route_reduce": {
+          "mean_ms": 0.28433082000000004,
+          "median_ms": 0.28430500000000003,
+          "calls_per_step": {
+            "120": 50
+          }
+        },
+        "cutlass_gemm_universal": {
+          "mean_ms": 2.55994792,
+          "median_ms": 2.5622299999999987,
+          "calls_per_step": {
+            "160": 50
+          }
+        },
+        "activation": {
+          "mean_ms": 1.5169782200000002,
+          "median_ms": 1.4908709999999996,
+          "calls_per_step": {
+            "80": 50
+          }
+        }
+      }
+    }
+  },
+  "c128_bs57_matched_kv": {
+    "156": {
+      "n": 22,
+      "span_median_ms": 22.7441572265625,
+      "span_mean_ms": 22.72365252130682,
+      "kv_min_mean_max": [
+        1656.1052631578948,
+        1664.1746411483255,
+        1671.421052631579
+      ],
+      "kernel_groups": {
+        "gdn_recurrent": {
+          "mean_ms": 5.117394272727273,
+          "median_ms": 5.119027,
+          "calls_per_step": {
+            "30": 22
+          }
+        },
+        "gdn_conv": {
+          "mean_ms": 0.21694672727272726,
+          "median_ms": 0.2168625,
+          "calls_per_step": {
+            "30": 22
+          }
+        },
+        "full_attention": {
+          "mean_ms": 0.7950831818181817,
+          "median_ms": 0.7935685000000001,
+          "calls_per_step": {
+            "10": 22
+          }
+        },
+        "moe_experts": {
+          "mean_ms": 12.077630363636365,
+          "median_ms": 12.161797,
+          "calls_per_step": {
+            "80": 22
+          }
+        },
+        "moe_route_reduce": {
+          "mean_ms": 0.2635928181818182,
+          "median_ms": 0.26326350000000004,
+          "calls_per_step": {
+            "120": 22
+          }
+        },
+        "cutlass_gemm_universal": {
+          "mean_ms": 2.1816799090909096,
+          "median_ms": 2.1830680000000005,
+          "calls_per_step": {
+            "160": 22
+          }
+        },
+        "activation": {
+          "mean_ms": 0.9357063181818184,
+          "median_ms": 0.9350230000000002,
+          "calls_per_step": {
+            "80": 22
+          }
+        }
+      }
+    },
+    "ser558": {
+      "n": 22,
+      "span_median_ms": 22.400126953125,
+      "span_mean_ms": 22.219358354048293,
+      "kv_min_mean_max": [
+        1656.6315789473683,
+        1664.274322169059,
+        1671.9122807017543
+      ],
+      "kernel_groups": {
+        "gdn_recurrent": {
+          "mean_ms": 4.197004,
+          "median_ms": 4.1975995,
+          "calls_per_step": {
+            "30": 22
+          }
+        },
+        "gdn_conv": {
+          "mean_ms": 0.1752975,
+          "median_ms": 0.1756635,
+          "calls_per_step": {
+            "30": 22
+          }
+        },
+        "full_attention": {
+          "mean_ms": 0.620198,
+          "median_ms": 0.6200165,
+          "calls_per_step": {
+            "10": 22
+          }
+        },
+        "moe_experts": {
+          "mean_ms": 12.583152954545454,
+          "median_ms": 12.765196499999995,
+          "calls_per_step": {
+            "80": 22
+          }
+        },
+        "moe_route_reduce": {
+          "mean_ms": 0.2891918181818182,
+          "median_ms": 0.28830550000000005,
+          "calls_per_step": {
+            "120": 22
+          }
+        },
+        "cutlass_gemm_universal": {
+          "mean_ms": 2.570416590909091,
+          "median_ms": 2.5707604999999996,
+          "calls_per_step": {
+            "160": 22
+          }
+        },
+        "activation": {
+          "mean_ms": 1.4495671818181821,
+          "median_ms": 1.470692,
+          "calls_per_step": {
+            "80": 22
+          }
+        }
+      }
+    }
+  },
+  "c1_prefill_pairs": {
+    "156": [
+      {
+        "label": "step[EXTEND bs=1 toks=128 c_sq=128 c_sqsq=16384 c_sqsk=204800 c_sk=1600]",
+        "span_ms": 32.493130859375,
+        "gpu_kernel_union_ms": 22.1196806640625
+      },
+      {
+        "label": "step[EXTEND bs=1 toks=111 c_sq=111 c_sqsq=12321 c_sqsk=175713 c_sk=1583]",
+        "span_ms": 33.7591474609375,
+        "gpu_kernel_union_ms": 21.15848828125
+      },
+      {
+        "label": "step[EXTEND bs=1 toks=114 c_sq=114 c_sqsq=12996 c_sqsk=180804 c_sk=1586]",
+        "span_ms": 34.077771484375,
+        "gpu_kernel_union_ms": 21.3169990234375
+      }
+    ],
+    "ser558": [
+      {
+        "label": "step[EXTEND bs=1 toks=128 c_sq=128 c_sqsq=16384 c_sqsk=204800 c_sk=1600]",
+        "span_ms": 27.0207041015625,
+        "gpu_kernel_union_ms": 22.18354296875
+      },
+      {
+        "label": "step[EXTEND bs=1 toks=111 c_sq=111 c_sqsq=12321 c_sqsk=175713 c_sk=1583]",
+        "span_ms": 26.08457421875,
+        "gpu_kernel_union_ms": 21.3059677734375
+      },
+      {
+        "label": "step[EXTEND bs=1 toks=114 c_sq=114 c_sqsq=12996 c_sqsk=180804 c_sk=1586]",
+        "span_ms": 25.8036767578125,
+        "gpu_kernel_union_ms": 21.562361328125
+      }
+    ]
+  },
+  "c128_prefill_pairs": {
+    "156": [
+      {
+        "label": "step[EXTEND bs=1 toks=72 c_sq=72 c_sqsq=5184 c_sqsk=111168 c_sk=1544]",
+        "span_ms": 32.011185546875,
+        "gpu_kernel_union_ms": 18.977732421875
+      },
+      {
+        "label": "step[EXTEND bs=1 toks=132 c_sq=132 c_sqsq=17424 c_sqsk=211728 c_sk=1604]",
+        "span_ms": 32.1599873046875,
+        "gpu_kernel_union_ms": 22.09584375
+      }
+    ],
+    "ser558": [
+      {
+        "label": "step[EXTEND bs=1 toks=72 c_sq=72 c_sqsq=5184 c_sqsk=111168 c_sk=1544]",
+        "span_ms": 22.6363994140625,
+        "gpu_kernel_union_ms": 19.2304248046875
+      },
+      {
+        "label": "step[EXTEND bs=1 toks=132 c_sq=132 c_sqsq=17424 c_sqsk=211728 c_sk=1604]",
+        "span_ms": 25.5384580078125,
+        "gpu_kernel_union_ms": 22.4560029296875
+      }
+    ]
+  }
+}

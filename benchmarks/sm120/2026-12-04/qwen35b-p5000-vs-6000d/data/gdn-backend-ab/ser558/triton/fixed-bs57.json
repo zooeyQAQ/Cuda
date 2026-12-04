@@ -1,0 +1,35 @@
+{
+  "samples": [
+    {
+      "wall_s": 1.9525693149771541,
+      "cached_tokens": 83904,
+      "requests": 57,
+      "output": 103
+    },
+    {
+      "wall_s": 1.9853499869350344,
+      "cached_tokens": 83904,
+      "requests": 57,
+      "output": 103
+    },
+    {
+      "wall_s": 1.9907343810191378,
+      "cached_tokens": 83904,
+      "requests": 57,
+      "output": 103
+    },
+    {
+      "wall_s": 1.9447194810491055,
+      "cached_tokens": 83904,
+      "requests": 57,
+      "output": 103
+    },
+    {
+      "wall_s": 1.9440268110483885,
+      "cached_tokens": 83904,
+      "requests": 57,
+      "output": 103
+    }
+  ],
+  "median_ms": 1952.5693149771541
+}
