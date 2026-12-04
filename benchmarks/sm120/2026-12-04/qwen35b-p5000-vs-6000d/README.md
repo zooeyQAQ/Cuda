@@ -49,11 +49,18 @@ NVML 的 `nvmlDeviceGetMemoryBusWidth` 与 CUDA 属性查询分别确认两台�
 
 两卡同用 BF16 状态进行 FlashInfer GDN A/B 时，156 的 C128 为 21.17 → 20.90 QPS，6000D 为 21.97 → 22.77 QPS。每个后端仅一个 30 秒稳态窗口。两个固定 BS57 的 GDN 分项均略慢，6000D 的单次端到端改善无法归给大批 GDN 加速。两卡各有 4/6 条合成输出完全一致，随机合成请求上的 token 分歧另行记录。
 
+## 历史性能基线
+
+此前的 Qwen3-4B BF16 本机对照中，156 和 ser558 在 60/C1 为 53.96／54.46 QPS，在 60/C16 为 277.11／213.55 QPS，在 1024/C32 为 24.18／17.33 QPS。历史固定批以及 Chat C16 的配对 trace 使用 156 和另一台 6000D（ser552）。早期的 Qwen3.6-35B FP8 合成回放也随历史数据归档。
+
+[历史端到端数据、Prefill 算子汇总和 8 份 GPU-only trace](history/README.md)
+
 ## 归档索引
 
 | 内容 | 入口 |
 |---|---|
 | 测试矩阵、发流和采集步骤 | [METHOD.md](METHOD.md) |
+| 历史 4B 和早期 35B 对照 | [历史归档](history/) |
 | 同容量 C1/C8/C64/C128 全量统计 | [capacity-41-57.json](data/capacity-41-57.json) |
 | 89、103 token 上限与 RTT 校准 | [RTT 回放](data/rtt-replay/) |
 | 实际审核 C1、C128 的 GPU-only trace、逐步与对照 JSON | [真实负载 profile](data/real-profile/) |
